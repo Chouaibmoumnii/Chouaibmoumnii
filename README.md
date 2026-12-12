@@ -5,6 +5,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://chouaibmoumnii.github.io/portfolio/">Website</a> ·
   <a href="https://www.linkedin.com/in/chouaib-moumni">LinkedIn</a> ·
   <a href="mailto:chouaibmoumni10@gmail.com">chouaibmoumni10@gmail.com</a> ·
   <a href="#selected-work">Selected work</a> ·
@@ -16,7 +17,9 @@
 
 I'm a full-stack software engineer based in Tunis, with an engineering degree from ESPRIT. I build products end to end — React and React Native interfaces, Node.js and Python back ends, MongoDB and SQL data — and the AI features that sit on top of them: recommendations, predictions, moderation.
 
-Right now I'm the founder of **POKI**, a community app where pet owners look after each other's pets.
+**Now building** — two products, not public yet:
+- **POKI** (founder) — a community app where pet owners look after each other's pets. React Native, NestJS, MongoDB.
+- **Barbera** — salon and barber booking for Tunisia: mobile app, bilingual website (FR / AR) and admin, for a client.
 
 <br>
 
@@ -24,17 +27,7 @@ Right now I'm the founder of **POKI**, a community app where pet owners look aft
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Chouaibmoumnii/barbera-case-study">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/barbera-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cards/barbera-light.png">
-  <img alt="Barbera" src="assets/cards/barbera-light.png" width="100%">
-</picture>
-</a>
-<p><a href="https://github.com/Chouaibmoumnii/barbera-case-study"><b>Barbera</b></a><br>Book a barber or a salon in Tunisia: mobile app, bilingual website (FR / AR, RTL), admin and API. Server-side booking engine, 41 test files.<br><sub>React Native · Expo · TypeScript · Node.js · MongoDB Atlas</sub></p>
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <a href="https://github.com/Chouaibmoumnii/believe-permis-case-study">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/believe-permis-dark.png">
@@ -91,7 +84,7 @@ Right now I'm the founder of **POKI**, a community app where pet owners look aft
 </tr>
 </table>
 
-<sub>Barbera and Believe Permis are documented as case studies; their source code is private.</sub>
+<sub>Believe Permis is client work, documented as a case study; its source code is private.</sub>
 
 ## What I build
 
@@ -170,4 +163,4 @@ Languages: Arabic · French (professional) · English (professional) · Spanish 
 ## Contact
 
 Open to full-time roles, freelance projects and startup collaborations.<br>
-**[chouaibmoumni10@gmail.com](mailto:chouaibmoumni10@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/chouaib-moumni)**
+**[chouaibmoumni10@gmail.com](mailto:chouaibmoumni10@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/chouaib-moumni)** · **[Website](https://chouaibmoumnii.github.io/portfolio/)**
