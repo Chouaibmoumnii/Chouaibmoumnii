@@ -83,9 +83,33 @@ def svg(theme, total, weeks, days):
 </svg>'''
 
 
+SECTION = """## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
+  <img alt="Contribution activity over the last 12 months" src="assets/activity-light.svg" width="100%">
+</picture>
+
+<sub>Refreshed every Monday by a workflow in this repository. Most of my work happens in private repositories.</sub>
+"""
+MIN_ACTIVE_DAYS = 30  # below this, the public calendar says more about visibility settings than about work
+
+
+def update_readme(active):
+    text = open("README.md", encoding="utf-8").read()
+    start, end = "<!-- activity:start -->", "<!-- activity:end -->"
+    body = "\n" + SECTION + "\n" if active >= MIN_ACTIVE_DAYS else "\n"
+    head, rest = text.split(start, 1)
+    _, tail = rest.split(end, 1)
+    open("README.md", "w", encoding="utf-8").write(head + start + body + end + tail)
+
+
 if __name__ == "__main__":
     total, weeks, days = fetch()
     for theme in THEMES:
         with open(f"assets/activity-{theme}.svg", "w") as f:
             f.write(svg(theme, total, weeks, days))
-    print(f"{total} contributions, {len(days)} days rendered")
+    active = sum(1 for d in days if d["contributionCount"])
+    update_readme(active)
+    print(f"{total} contributions, {active} active days; section {'shown' if active >= MIN_ACTIVE_DAYS else 'hidden'}")

@@ -164,15 +164,8 @@ Languages: Arabic · French (professional) · English (professional) · Spanish 
 - Shipping LLM features to production: evaluation, latency and cost
 - End-to-end testing strategies with Playwright
 
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img alt="Contribution activity over the last 12 months" src="assets/activity-light.svg" width="100%">
-</picture>
-
-<sub>Refreshed every Monday by a workflow in this repository. Most of my work happens in private repositories.</sub>
+<!-- activity:start -->
+<!-- activity:end -->
 
 ## Contact
 
