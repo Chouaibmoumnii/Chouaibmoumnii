@@ -17,6 +17,8 @@
 
 I'm a full-stack software engineer based in Tunis, with an engineering degree from ESPRIT. I build products end to end — React and React Native interfaces, Node.js and Python back ends, MongoDB and SQL data — and the AI features that sit on top of them: recommendations, predictions, moderation.
 
+**Hiring?** Paste your job description into **[Recruiter Match](https://chouaibmoumnii.github.io/recruiter-match/)** — you get a match score, the projects to look at first with evidence, and my gaps, stated plainly.
+
 **Now building** — two products, not public yet:
 - **POKI** (founder) — a community app where pet owners look after each other's pets. React Native, NestJS, MongoDB.
 - **Barbera** — salon and barber booking for Tunisia: mobile app, bilingual website (FR / AR) and admin, for a client.
@@ -26,6 +28,18 @@ I'm a full-stack software engineer based in Tunis, with an engineering degree fr
 ## Selected work
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://chouaibmoumnii.github.io/recruiter-match/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/recruiter-match-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards/recruiter-match-light.png">
+  <img alt="Recruiter Match" src="assets/cards/recruiter-match-light.png" width="100%">
+</picture>
+</a>
+<p><a href="https://chouaibmoumnii.github.io/recruiter-match/"><b>Recruiter Match</b></a> · <a href="https://github.com/Chouaibmoumnii/recruiter-match">source</a><br>Paste a job description, see how I fit: score computed by code, top projects with cited evidence, honest gaps, Q&amp;A grounded in documented facts. Evaluated on 15 offers.<br><sub>React · TypeScript · Cloudflare Workers · Gemini · Vitest</sub></p>
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 <a href="https://github.com/Chouaibmoumnii/believe-permis-case-study">
