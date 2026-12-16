@@ -109,9 +109,6 @@ I'm a full-stack software engineer based in Tunis, with an engineering degree fr
 
 ## Experience
 
-**Founder** · POKI · *Aug 2026 – present*<br>
-Building a community pet-care app where owners and hosts help each other. React Native app, NestJS API, MongoDB.
-
 **Full-Stack Developer** · Millesima Technologies · *Feb 2025 – Sep 2025*<br>
 Event management and live-streaming platform on the MERN stack. Built the AI module (event recommendations, engagement prediction, insights for organisers), live chat, polls and Q&A with AI-assisted moderation; containerised with Docker and shipped through CI/CD.
 
@@ -157,7 +154,7 @@ E-commerce site for computer hardware: JavaScript, Bootstrap, PHP and MySQL.
 
 ## Education
 
-**Engineering degree in Full-Stack Development** · ESPRIT, Tunis · *2022 – 2025*<br>
+**Engineering degree in Full-Stack Development** · ESPRIT, Tunis · 2025*<br>
 Certifications: Microsoft Azure Fundamentals · Hedera Certification Program (Dar Blockchain)<br>
 Languages: Arabic · French (professional) · English (professional) · Spanish (intermediate)
 
