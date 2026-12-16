@@ -20,9 +20,6 @@ I'm a full-stack software engineer based in Tunis, with an engineering degree fr
 **Hiring?** Paste your job description into **[Recruiter Match](https://chouaibmoumnii.github.io/recruiter-match/)** — you get a match score, the projects to look at first with evidence, and my gaps, stated plainly.
 
 **Now building** — two products, not public yet:
-- **POKI** (founder) — a community app where pet owners look after each other's pets. React Native, NestJS, MongoDB.
-- **Barbera** — salon and barber booking for Tunisia: mobile app, bilingual website (FR / AR) and admin, for a client.
-
 <br>
 
 ## Selected work
